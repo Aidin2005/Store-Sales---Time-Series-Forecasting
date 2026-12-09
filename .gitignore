@@ -1,0 +1,18 @@
+# Данные не храним в репозитории: исходники скачиваются с Kaggle, витрина собирается SQL-скриптами
+store-sales-time-series-forecasting/
+data/
+*.csv
+*.zip
+
+# Python и Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Системные и локальные файлы
+.DS_Store
+.claude/
+.vscode/
+.idea/
